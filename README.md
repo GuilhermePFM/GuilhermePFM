@@ -1,16 +1,30 @@
-## Hi there 👋
+# Guilherme Machado
 
-<!--
-**GuilhermePFM/GuilhermePFM** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Engineer and technical leader with 9+ years building data systems, optimization models, and decision-support tools — mostly in the energy sector. Now co-founding **[Fikko](https://use.fikko.com.br)**, a fintech for shared financial management, where I own the full stack and product decisions end-to-end.
 
-Here are some ideas to get you started:
+I care about systems that actually work in production.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+**Currently working on**
+- Fikko — Next.js · Django · Postgres · Redis · Celery · Railway · ML categorization
+
+**Background**
+- Head of Digitalization @ Statkraft Brazil — revenue projection systems, market/credit risk models, BI infrastructure (PySpark · Azure · Power BI)
+- Software Engineer & Quant Developer @ PSR Energy Consulting — stochastic optimization models for energy planning (SDDP), CI/CD infrastructure, international clients (Colombia, Peru)
+
+**Education**
+- M.Sc. Decision Support Methods — PUC-Rio
+- Electrical Engineering — UFRJ / CentraleSupélec (Paris)
+
+---
+
+**Languages & tools I reach for**
+
+Python · SQL · PySpark · Django · Next.js · Postgres · Redis · Azure · Power BI · Docker
+
+---
+
+🌐 [gmachado.dev](https://gmachado.dev)  
+💼 [linkedin/guilhermepereirafreiremachado](https://www.linkedin.com/in/guilhermepereirafreiremachado/)  
+✉️ gui@gmachado.dev
