@@ -38,10 +38,8 @@ I worked on R&D for SDDP, a stochastic optimization model used for power-system 
 
 ## Side projects
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| **Simplex Benchmark** | Revised simplex method implemented in six languages and benchmarked on Netlib LP instances | Rust · Python · Julia · C++ · Go · TypeScript |
-| **Hourly Energy Contract Pricing** | Stochastic optimization to price hourly energy contracts | Julia · Python · Gurobi · Pyomo |
+| **[Battery Dispatch Model](https://github.com/GuilhermePFM/BatteryDispatchModel)** | Mixed-integer program that schedules a battery trading in two electricity markets (half-hourly and hourly), accounting for efficiency losses, cycle limits and degradation. Three years of half-hourly data (52,608 periods) are split into rolling windows with foresight. Every figure in the docs can be reproduced with a single command. | Python · MILP · uv |
+| **[Simplex Benchmark](https://github.com/GuilhermePFM/Simplex)** | The two-phase revised simplex method, implemented from scratch in six languages and benchmarked on Netlib LP problems for solve time and peak memory | Rust · Python · Julia · C++ · Go · TypeScript |
 
 ## Stack
 
@@ -59,6 +57,5 @@ I worked on R&D for SDDP, a stochastic optimization model used for power-system 
 
 ---
 
-🌐 [gmachado.dev](https://gmachado.dev)  
 💼 [linkedin/guilhermepereirafreiremachado](https://www.linkedin.com/in/guilhermepereirafreiremachado/)  
 ✉️ gui@gmachado.dev
